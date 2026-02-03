@@ -22,7 +22,7 @@ const Navbar = () => {
         <Link to="/allproducts">All Products</Link>
 
         {isSeller && (
-          <Link to="/seller/products">My Store</Link>
+          <Link to="/seller/products/active">My Store</Link>
         )}
 
         {isBuyerOnly && (

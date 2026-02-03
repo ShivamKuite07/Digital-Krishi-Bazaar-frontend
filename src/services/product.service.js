@@ -27,10 +27,10 @@ export const getProductById = (id) =>
    ====================== */
 
 // Seller sees only HIS products
-// export const getProductsByUser = (userId) =>
-//   api.get(`/users/${userId}/products`);
-
 export const getProductsByUser = (userId) =>
+  api.get(`/users/${userId}/products`);
+
+export const getProductsByUserActive = (userId) =>
   api.get(`/products/seller/${userId}/active`);
 
 

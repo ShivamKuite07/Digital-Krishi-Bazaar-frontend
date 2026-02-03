@@ -19,6 +19,8 @@ const EditProduct = () => {
     price: "",
     quantityAvailable: "",
     unit: "PACK",
+    quality:"",
+    originPlace: "",
     categoryId: "",
     imageUrl: ""
   });
@@ -42,6 +44,8 @@ const EditProduct = () => {
           price: p.price,
           quantityAvailable: p.quantityAvailable,
           unit: p.unit,
+          quality: p.quality, 
+          originPlace: p.originPlace,
           categoryId: p.categoryId,
           imageUrl: p.imageUrl
         });
@@ -80,6 +84,8 @@ const EditProduct = () => {
       !form.price ||
       !form.quantityAvailable ||
       !form.unit ||
+      !form.quality ||
+      !form.originPlace ||
       !form.categoryId
     ) {
       setModalType("error");
@@ -134,6 +140,22 @@ const EditProduct = () => {
         <textarea
           name="description"
           value={form.description}
+          onChange={handleChange}
+        />
+
+        <input
+          type="text"
+          name="quality"
+          placeholder="Product Quality"
+          value={form.quality}
+          onChange={handleChange}
+        />
+
+         <input
+          type="text"
+          name="originPlace"
+          placeholder="Product Origin Place"
+          value={form.originPlace}
           onChange={handleChange}
         />
 

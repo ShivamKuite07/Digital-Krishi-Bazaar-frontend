@@ -137,6 +137,14 @@ useEffect(() => {
             {/* META */}
             <div className="meta">
               <p><b>Seller:</b> {product.sellerName}</p>
+
+              {product.quality && (
+                <p><b>Quality:</b> {product.quality}</p>
+              )}
+
+              {product.originPlace && (
+                <p><b>Origin:</b> {product.originPlace}</p>
+              )}
             </div>
 
             {/* ADD TO CART */}

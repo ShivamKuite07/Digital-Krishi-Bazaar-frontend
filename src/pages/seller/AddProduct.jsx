@@ -14,6 +14,8 @@ const AddProduct = () => {
     productName: "",
     description: "",
     price: "",
+    quality: "",
+    originPlace: "",
     quantityAvailable: "",
     unit: "PACK",
     categoryId: "",
@@ -55,6 +57,8 @@ const AddProduct = () => {
       !form.description ||
       !form.price ||
       !form.quantityAvailable ||
+      !form.quality ||
+      !form.originPlace ||
       !form.unit ||
       !form.categoryId ||
       !form.imageUrl
@@ -109,6 +113,20 @@ const AddProduct = () => {
         <textarea
           name="description"
           placeholder="Product Description"
+          onChange={handleChange}
+        />
+
+        <input
+          type="text"
+          name="quality"
+          placeholder="Product Quality"
+          onChange={handleChange}
+        />
+
+         <input
+          type="text"
+          name="originPlace"
+          placeholder="Product Origin Place"
           onChange={handleChange}
         />
 
